@@ -48,11 +48,9 @@
 
 ### 📌 Featured Projects
 
-> *Currently building a new portfolio of AI-powered applications — stay tuned!*
-
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| *Coming Soon* | AI-powered application in active development | Python, TypeScript, Gemini |
+| **[DocuMind AI](https://github.com/nurhakgokkaya/documind-ai)** | AI-powered Document & Lecture Notes Assistant (hybrid BM25 + vector RAG) with inline citations, interactive Source Inspector, and TR/EN UI | Python, FastAPI, TypeScript, React, PostgreSQL, Gemini 4 |
 
 ---
 
