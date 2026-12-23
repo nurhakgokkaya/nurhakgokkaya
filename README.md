@@ -51,6 +51,7 @@
 | Project | Description | Tech |
 | :--- | :--- | :--- |
 | **[DocuMind AI](https://github.com/nurhakgokkaya/documind-ai)** | AI-powered Document & Lecture Notes Assistant (hybrid BM25 + vector RAG) with inline citations, interactive Source Inspector, and TR/EN UI | Python, FastAPI, TypeScript, React, PostgreSQL, Gemini 4 |
+| **[InsightPulse AI](https://github.com/nurhakgokkaya/insightpulse-ai)** | AI-powered Business & Data Analytics Workbench with CSV/Excel profiling, read-only SQL guardrail, NL-to-SQL, Recharts visualizations, and executive reports | Python, FastAPI, TypeScript, React, PostgreSQL, Recharts, Gemini 4 |
 
 ---
 
